@@ -55,6 +55,8 @@
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body class="intro">
+  <!-- motyw świąteczny sam od 1 grudnia do 6 stycznia (podgląd poza sezonem: ?xmas) -->
+  <script>(function (d) { var m = d.getMonth(), t = d.getDate(); if (m === 11 || (m === 0 && t <= 6) || /[?&]xmas/.test(location.search)) document.body.classList.add('xmas'); })(new Date());</script>
   <!-- Intro: piorun i rozszyfrowujący się napis, potem ekran rozsypuje się na piksele -->
   <div class="intro-screen" id="intro" aria-hidden="true">
     <svg class="strike" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M54 -2 L44 30 L56 33 L41 62 L53 64 L47 100"/></svg>
@@ -98,6 +100,7 @@
       <div class="hero-grid">
         <div class="hero-c">
           <div class="eyebrow in-1"><span class="led"></span>Minecraft 1.21.8 – 26.3 · Windows</div>
+          <a class="xm-chip in-1" href="#szafa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M4.9 6l14.2 12M4.9 18 19.1 6M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></svg>Kolekcja świąteczna w launcherze · prezent za darmo</a>
           <h1 class="split in-2" aria-label="Graj szybciej. Wyglądaj lepiej."><span class="ln">Graj szybciej.</span><span class="ln acc">Wyglądaj lepiej.</span></h1>
           <p class="lead in-3">Launcher Minecraft z własnym klientem, kosmetykami i modami w jednym kliknięciu. Za darmo.</p>
           <div class="cta in-4">
@@ -211,6 +214,10 @@
         <small class="rv">Przymierzalnia</small>
         <h2 class="split rv"><span class="ln">Przymierz, zanim</span><span class="ln"><em>zagrasz</em>.</span></h2>
         <p class="rv">To ta sama postać 3D, co w launcherze. Klikaj i zobacz, jak będziesz wyglądać w grze.</p>
+        <div class="xm-banner rv" aria-label="Kolekcja świąteczna">
+          <span class="xm-banner-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span>
+          <span><b>Kolekcja świąteczna już w launcherze</b><small>Choinka, Śnieżyca, Piernik, czapka Mikołaja 3D, lodowe skrzydła i płatki śniegu. Peleryna „Prezent od JVRAS” za darmo dla każdego.</small></span>
+        </div>
       </div>
       <div class="wr rv">
         <div class="wr-stage">
@@ -226,6 +233,12 @@
             <button data-v="cape_galaxy" style="--p:url(cosmetics/cape_galaxy.png)" title="Galaktyka"></button>
             <button data-v="cape_ember" style="--p:url(cosmetics/cape_ember.png)" title="Żar"></button>
             <button data-v="cape_obsidian" style="--p:url(cosmetics/cape_obsidian.png)" title="Obsydian"></button>
+            <button data-v="cape_xmas_gift" class="xm-cape" style="--p:url(cosmetics/cape_xmas_gift.png)" title="Prezent od JVRAS"></button>
+            <button data-v="cape_xmas_tree" class="xm-cape" style="--p:url(cosmetics/cape_xmas_tree.png)" title="Choinka"></button>
+            <button data-v="cape_xmas_sweater" class="xm-cape" style="--p:url(cosmetics/cape_xmas_sweater.png)" title="Świąteczny sweter"></button>
+            <button data-v="cape_snowfall" class="xm-cape" style="--p:url(cosmetics/cape_snowfall.png)" title="Śnieżyca"></button>
+            <button data-v="cape_gingerbread" class="xm-cape" style="--p:url(cosmetics/cape_gingerbread.png)" title="Piernik"></button>
+            <button data-v="cape_candy_cane" class="xm-cape" style="--p:url(cosmetics/cape_candy_cane.png)" title="Laska cukrowa"></button>
             <button data-v="" class="none" title="Bez peleryny">×</button>
           </div></div>
           <div class="wr-g"><h4>Skrzydła</h4><div class="wr-ch" data-slot="wings">
@@ -336,5 +349,6 @@
 
   <script src="assets/skin3d.js"></script>
   <script src="assets/site.js"></script>
+  <script src="assets/xmas.js"></script>
 </body>
 </html>
