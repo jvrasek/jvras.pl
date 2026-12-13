@@ -644,7 +644,8 @@
   let heroSkin = null, wrSkin = null;
   const SKIN = 'assets/skin-jvras.png';
   const COS = {
-    cape: { cape_lightning: 'Błyskawica JVRAS', cape_neon: 'Neon', cape_frost: 'Szron', cape_galaxy: 'Galaktyka', cape_ember: 'Żar', cape_obsidian: 'Obsydian' },
+    cape: { cape_lightning: 'Błyskawica JVRAS', cape_neon: 'Neon', cape_frost: 'Szron', cape_galaxy: 'Galaktyka', cape_ember: 'Żar', cape_obsidian: 'Obsydian',
+      cape_xmas_gift: 'Prezent od JVRAS', cape_xmas_tree: 'Choinka', cape_xmas_sweater: 'Świąteczny sweter', cape_snowfall: 'Śnieżyca', cape_gingerbread: 'Piernik', cape_candy_cane: 'Laska cukrowa' },
     wings: { energy: { shape: 'energy', c1: '#FFE600', c2: 'rgba(245,158,11,0.15)', n: 'Skrzydła energii' }, angel: { shape: 'feather', c1: '#ffffff', c2: '#cbd5e1', n: 'Anielskie skrzydła' }, dragon: { shape: 'bat', c1: '#3b1d5e', c2: '#120a1f', n: 'Smocze skrzydła' } },
     head: { halo: { kind: 'halo', color: '#FFE600', n: 'Aureola' }, crown: { kind: 'crown', color: '#FBBF24', n: 'Korona' } },
     particles: { sparks: { kind: 'sparks', color: '#FFE600', n: 'Iskry' }, aura: { kind: 'aura', color: '#FACC15', n: 'Aura' }, stars: { kind: 'stars', color: '#ffffff', n: 'Gwiazdy' } },
@@ -664,7 +665,7 @@
     if (h) {
       heroSkin = window.JvrasSkin.mount(h);
       heroSkin.setSkin({ skin: SKIN });
-      heroSkin.setCosmetics({ cape: { tex: 'assets/cosmetics/cape_lightning.png' }, wings: { shape: 'energy', c1: '#FFE600', c2: 'rgba(245,158,11,0.15)' }, particles: { kind: 'sparks', color: '#FFE600' } }, { quiet: true });
+      heroSkin.setCosmetics({ cape: { tex: 'assets/cosmetics/' + (document.body.classList.contains('xmas') ? 'cape_xmas_tree' : 'cape_lightning') + '.png' }, wings: { shape: 'energy', c1: '#FFE600', c2: 'rgba(245,158,11,0.15)' }, particles: { kind: 'sparks', color: '#FFE600' } }, { quiet: true });
     }
     const w = $('#wr-skin');
     if (w) {
